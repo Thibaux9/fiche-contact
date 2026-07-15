@@ -1,0 +1,211 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Thibaut Groos — Relais Industries</title>
+<style>
+  @import url('https://fonts.googleapis.com/css2?family=Poppins:wght@400;500;600;700&family=Inter:wght@400;500&display=swap');
+
+  * { margin:0; padding:0; box-sizing:border-box; }
+
+  body {
+    font-family: 'Inter', 'Liberation Sans', sans-serif;
+    background: #FAF9F6;
+    color: #1A2C40;
+    display: flex;
+    justify-content: center;
+    padding: 32px 16px;
+  }
+
+  .card {
+    width: 100%;
+    max-width: 460px;
+    background: #fff;
+    border-radius: 24px;
+    box-shadow: 0 10px 40px rgba(26,44,64,0.08);
+    overflow: hidden;
+    border: 1px solid #EEEEE9;
+  }
+
+  .band {
+    background: #1A2C40;
+    padding: 36px 32px 60px 32px;
+    position: relative;
+    overflow: hidden;
+  }
+
+  .ring {
+    position: absolute;
+    border-radius: 50%;
+    border: 18px solid #6FF0C6;
+    opacity: 0.35;
+    width: 260px; height: 260px;
+    top: -120px; right: -100px;
+  }
+
+  .logo {
+    font-family: 'Poppins', sans-serif;
+    font-weight: 700;
+    font-size: 15px;
+    letter-spacing: 1px;
+    color: #6FF0C6;
+    position: relative;
+  }
+  .logo span { color: #fff; opacity: 0.85; font-weight: 400; display:block; font-size: 11px; letter-spacing: 2px; margin-top: 4px;}
+
+  .avatar {
+    width: 96px; height: 96px;
+    border-radius: 50%;
+    background: #6FF0C6;
+    color: #1A2C40;
+    font-family: 'Poppins', sans-serif;
+    font-weight: 700;
+    font-size: 34px;
+    display: flex; align-items: center; justify-content: center;
+    position: absolute;
+    bottom: -48px; left: 32px;
+    border: 5px solid #fff;
+  }
+
+  .info {
+    padding: 64px 32px 28px 32px;
+  }
+
+  .name {
+    font-family: 'Poppins', sans-serif;
+    font-weight: 700;
+    font-size: 26px;
+  }
+
+  .role {
+    font-family: 'Poppins', sans-serif;
+    font-weight: 600;
+    font-size: 15px;
+    color: #2C9E7E;
+    margin-top: 4px;
+  }
+
+  .subrole {
+    font-size: 13.5px;
+    font-style: italic;
+    color: #8A96A0;
+    margin-top: 6px;
+  }
+
+  .pitch {
+    font-size: 14.5px;
+    line-height: 1.55;
+    color: #45525C;
+    margin-top: 18px;
+  }
+
+  .actions {
+    display: flex;
+    gap: 10px;
+    padding: 0 32px;
+    margin-top: 22px;
+  }
+
+  .btn {
+    flex: 1;
+    text-align: center;
+    padding: 13px 10px;
+    border-radius: 12px;
+    font-family: 'Poppins', sans-serif;
+    font-weight: 600;
+    font-size: 13px;
+    text-decoration: none;
+    letter-spacing: 0.2px;
+  }
+  .btn-primary { background: #1A2C40; color: #fff; }
+  .btn-secondary { background: #EFFBF6; color: #1A2C40; border: 1px solid #CDEFE2; }
+
+  .fields {
+    padding: 28px 32px 8px 32px;
+  }
+
+  .field {
+    display: flex;
+    padding: 14px 0;
+    border-top: 1px solid #F0F0EC;
+    gap: 4px;
+  }
+  .field:first-child { border-top: none; }
+
+  .flabel {
+    font-family: 'Poppins', sans-serif;
+    font-weight: 600;
+    font-size: 10.5px;
+    letter-spacing: 1.6px;
+    color: #6FD9B8;
+    width: 110px;
+    flex-shrink: 0;
+    padding-top: 2px;
+  }
+
+  .fvalue { font-size: 14.5px; color: #1A2C40; line-height: 1.4; }
+  .fvalue a { color: #1A2C40; text-decoration: none; }
+  .fvalue .sub { display:block; font-size: 12.5px; color: #8A96A0; margin-top: 2px;}
+
+  .footer {
+    padding: 22px 32px 28px 32px;
+    border-top: 1px solid #F0F0EC;
+    font-size: 12px;
+    color: #8A96A0;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+  }
+  .footer b { color: #1A2C40; }
+</style>
+</head>
+<body>
+  <div class="card">
+    <div class="band">
+      <div class="ring"></div>
+      <div class="logo">RELAIS INDUSTRIES<span>FABRICATION D'EMBALLAGES RESPONSABLES</span></div>
+      <div class="avatar">TG</div>
+    </div>
+
+    <div class="info">
+      <div class="name">Thibaut GROOS</div>
+      <div class="role">Développement Bureau d'Étude</div>
+      <div class="subrole">Alternant · Polytech Dijon</div>
+      <div class="pitch">Point de contact pour toute demande professionnelle&nbsp;: partenariats, projets d'emballages responsables ou mise en relation avec Relais Industries.</div>
+    </div>
+
+    <div class="actions">
+      <a class="btn btn-primary" href="contact.vcf" download>Enregistrer le contact</a>
+      <a class="btn btn-secondary" href="mailto:tgroos@relais-industries.com">Écrire un email</a>
+    </div>
+
+    <div class="fields">
+      <div class="field">
+        <div class="flabel">TÉLÉPHONE</div>
+        <div class="fvalue"><a href="tel:+33481091163">+33 (0)4 81 09 11 63</a><span class="sub"><a href="tel:+33450103450">+33 (0)4 50 10 34 50</a></span></div>
+      </div>
+      <div class="field">
+        <div class="flabel">EMAIL</div>
+        <div class="fvalue"><a href="mailto:tgroos@relais-industries.com">tgroos@relais-industries.com</a></div>
+      </div>
+      <div class="field">
+        <div class="flabel">LINKEDIN</div>
+        <div class="fvalue"><a href="https://www.linkedin.com/in/thibaut-groos/" target="_blank">linkedin.com/in/thibaut-groos</a></div>
+      </div>
+      <div class="field">
+        <div class="flabel">ENTREPRISE</div>
+        <div class="fvalue">Relais Industries<span class="sub">75 chemin des Prés Bouvaux, 74600 Annecy</span></div>
+      </div>
+      <div class="field">
+        <div class="flabel">WEB</div>
+        <div class="fvalue"><a href="https://www.relais-industries.com/" target="_blank">relais-industries.com</a></div>
+      </div>
+    </div>
+
+    <div class="footer">
+      <span><b>RELAIS INDUSTRIES</b> — emballages responsables</span>
+    </div>
+  </div>
+</body>
+</html>

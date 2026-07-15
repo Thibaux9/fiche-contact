@@ -1,0 +1,14 @@
+BEGIN:VCARD
+VERSION:3.0
+N:GROOS;Thibaut;;;
+FN:Thibaut GROOS
+ORG:Relais Industries
+TITLE:Développement Bureau d'Étude
+TEL;TYPE=WORK,VOICE:+33 4 81 09 11 63
+TEL;TYPE=WORK,VOICE:+33 4 50 10 34 50
+EMAIL;TYPE=WORK:tgroos@relais-industries.com
+ADR;TYPE=WORK:;;75 chemin des Prés Bouvaux;Annecy;;74600;France
+URL;TYPE=Website:https://www.relais-industries.com/
+URL;TYPE=LinkedIn:https://www.linkedin.com/in/thibaut-groos/
+NOTE:Fiche contact professionnelle
+END:VCARD
